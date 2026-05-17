@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>汽车媒体商业化破局与立体化客户分群策略</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+        /* 强制全局使用非衬线字体 */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            background-color: #f4f7f9;
+            color: #1e293b;
+        }
+        .card-shadow {
+            box-shadow: 0 4px 10px -2px rgba(0, 0, 0, 0.05), 0 2px 5px -2px rgba(0, 0, 0, 0.03);
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="gradient-bg text-white py-12 px-6 shadow-lg mb-8">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight drop-shadow-md">
+                汽车媒体商业化破局与立体化客户分群策略
+            </h1>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 space-y-10">
+
+        <section class="bg-white rounded-2xl p-8 card-shadow border border-slate-100">
+            <div class="flex items-center gap-2 mb-8">
+                <i class="ph-fill ph-lightbulb text-3xl text-amber-500"></i>
+                <h2 class="text-2xl font-bold text-slate-800">行业洞察 —— 品牌作为用户“依赖捷径”的底层变迁</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
+                <div class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-slate-100 -z-10 transform -translate-y-1/2"></div>
+                
+                <div class="bg-white border-2 border-slate-100 rounded-xl p-6 text-center relative z-10 hover:border-blue-200 transition-colors">
+                    <div class="text-slate-400 font-bold mb-1">阶段一：燃油时代</div>
+                    <div class="text-2xl font-black text-slate-800 mb-4">买历史</div>
+                    <div class="bg-slate-50 p-4 rounded-lg mb-4">
+                        <span class="text-xs text-slate-500 block mb-1">捷径密码</span>
+                        <span class="font-bold text-slate-700 text-lg">血统与Logo (可靠与面子)</span>
+                    </div>
+                    <p class="text-sm text-slate-500">平台旧价值：<span class="font-semibold text-slate-700">品牌曝光池</span></p>
+                </div>
+
+                <div class="bg-white border-2 border-slate-100 rounded-xl p-6 text-center relative z-10 hover:border-blue-200 transition-colors">
+                    <div class="text-slate-400 font-bold mb-1">阶段二：新能源初期</div>
+                    <div class="text-2xl font-black text-slate-800 mb-4">买配置</div>
+                    <div class="bg-slate-50 p-4 rounded-lg mb-4">
+                        <span class="text-xs text-slate-500 block mb-1">捷径密码</span>
+                        <span class="font-bold text-slate-700 text-lg">算力与参数 (科技平权)</span>
+                    </div>
+                    <p class="text-sm text-slate-500">平台旧价值：<span class="font-semibold text-slate-700">参数比对工具</span></p>
+                </div>
+
+                <div class="bg-blue-50 border-2 border-blue-500 rounded-xl p-6 text-center relative z-10 shadow-md">
+                    <div class="text-blue-600 font-bold mb-1">阶段三：智能化下半场</div>
+                    <div class="text-2xl font-black text-slate-900 mb-4">买确定性</div>
+                    <div class="bg-white p-4 rounded-lg mb-4 shadow-sm">
+                        <span class="text-xs text-slate-500 block mb-1">捷径密码</span>
+                        <span class="font-bold text-blue-700 text-lg">兑现能力 (所见即所得)</span>
+                    </div>
+                    <p class="text-sm text-slate-700">平台新定位：<br><span class="font-bold text-blue-800 text-base">✨ 技术信任的背书者与翻译官</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-2xl p-8 card-shadow border border-slate-100">
+            <div class="mb-8">
+                <h2 class="text-2xl font-bold text-slate-800">业务现状 —— 商机转化力与拓展力的亟待提升</h2>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-6">
+                <div class="w-full lg:w-1/3 bg-[#f8fafc] rounded-2xl p-6 border border-slate-100 flex flex-col shadow-sm">
+                    <h3 class="text-lg font-bold text-slate-800 mb-6 border-l-4 border-slate-300 pl-2">
+                        1. 转化力情况
+                    </h3>
+                    
+                    <div class="flex-1 flex flex-col gap-4 justify-center">
+                        <div class="bg-white border border-rose-100 rounded-xl p-5 shadow-sm relative overflow-hidden">
+                            <div class="absolute top-0 left-0 w-1 h-full bg-rose-400"></div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-sm font-semibold text-slate-600">4月商机转化率</span>
+                                <span class="text-xs text-slate-400 bg-slate-50 border border-slate-100 px-2 py-1 rounded">暂未及Q1商机转化率</span>
+                            </div>
+                            <div class="flex items-baseline gap-3 mt-2">
+                                <span class="text-4xl font-extrabold text-rose-500">47%</span>
+                                <span class="text-lg font-bold text-slate-300 italic">VS 65%</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-blue-100 rounded-xl p-5 shadow-sm relative overflow-hidden">
+                            <div class="absolute top-0 left-0 w-1 h-full bg-blue-500"></div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-sm font-semibold text-slate-600">4月金额转化率</span>
+                                <span class="text-xs text-slate-400 bg-slate-50 border border-slate-100 px-2 py-1 rounded">暂未及Q1金额转化率</span>
+                            </div>
+                            <div class="flex items-baseline gap-3 mt-2">
+                                <span class="text-4xl font-extrabold text-blue-600">50%</span>
+                                <span class="text-lg font-bold text-slate-300 italic">VS 72%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-2/3 bg-[#f8fafc] rounded-2xl p-6 border border-slate-100 flex flex-col shadow-sm">
+                    <h3 class="text-lg font-bold text-slate-800 mb-6 border-l-4 border-slate-300 pl-2">
+                        2. 拓展力情况
+                    </h3>
+                    
+                    <div class="flex flex-col md:flex-row gap-6 h-full relative">
+                        <div class="hidden md:block absolute left-1/2 top-4 bottom-4 w-px border-l border-dashed border-slate-300"></div>
+
+                        <div class="w-full md:w-1/2 flex flex-col pr-2">
+                            <div class="text-sm font-semibold text-slate-700 mb-4 text-center">商机后仍存缺口</div>
+                            <div id="waterfall-chart" class="flex-1 w-full min-h-[250px]"></div>
+                        </div>
+
+                        <div class="w-full md:w-1/2 flex flex-col pl-2">
+                            <div class="text-sm font-semibold text-slate-700 mb-4 text-center">新车上市项目，头部预算流失</div>
+                            <div id="share-chart" class="flex-1 w-full min-h-[280px]"></div>
+                            <div class="mt-4 mx-auto w-[88%] bg-[#fff1f2] text-slate-700 p-3 rounded-lg text-sm border border-red-100 font-medium text-center leading-relaxed">
+                                理想L9、部分阿维塔/沃尔沃等，<br>明确退出上市期垂媒投放
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gradient-to-r from-blue-900 to-indigo-800 rounded-2xl p-10 card-shadow text-center relative overflow-hidden">
+            <i class="ph-fill ph-quotes text-7xl text-white/10 absolute top-4 left-6"></i>
+            <p class="text-xl md:text-2xl font-semibold text-white leading-relaxed relative z-10 tracking-wide">
+                “预算缩减的普遍环境下，最大化抢夺并落袋更显重要。<br>
+                在品牌力回归与技术兑现的大趋势下，<span class="text-amber-400">赋能品牌更需精细化的因客施策。</span>”
+            </p>
+        </section>
+
+        <section>
+            <div class="flex items-center gap-2 mb-6">
+                <i class="ph-fill ph-cube text-3xl text-indigo-600"></i>
+                <h2 class="text-2xl font-bold">三维立体分群模型（算法引擎）</h2>
+                <span class="ml-2 text-base text-slate-500">量化标准看清客户真实钱袋子</span>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+                <div class="bg-white rounded-xl p-6 border-t-4 border-t-blue-500 card-shadow">
+                    <div class="flex items-center mb-2">
+                        <span class="bg-blue-100 text-blue-700 font-black w-8 h-8 rounded-lg flex items-center justify-center mr-3">X</span>
+                        <h3 class="font-bold text-lg text-slate-800">品牌势能指数 (Momentum)</h3>
+                    </div>
+                    <p class="text-xs text-slate-500 mb-5 h-8">品牌自带流量与溢价的能力<br>(决定沟通层级与溢价空间)</p>
+                    <ul class="space-y-4 text-sm">
+                        <li class="bg-slate-50 p-3 rounded">
+                            <span class="font-bold text-slate-800 block mb-1">1. 价格坚挺度 (40%)</span>
+                            <div class="text-xs text-slate-500 font-mono">100 - (均让利/指导价)*100</div>
+                        </li>
+                        <li class="bg-slate-50 p-3 rounded">
+                            <span class="font-bold text-slate-800 block mb-1">2. 线索净流入 (35%)</span>
+                            <div class="text-xs text-slate-500 font-mono">(流入-流出)/总线索</div>
+                        </li>
+                        <li class="bg-slate-50 p-3 rounded">
+                            <span class="font-bold text-slate-800 block mb-1">3. 漏斗丰度 (25%)</span>
+                            <div class="text-xs text-slate-500 font-mono">品牌自然关注/大盘均值</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 border-t-4 border-t-indigo-500 card-shadow">
+                    <div class="flex items-center mb-2">
+                        <span class="bg-indigo-100 text-indigo-700 font-black w-8 h-8 rounded-lg flex items-center justify-center mr-3">Y</span>
+                        <h3 class="font-bold text-lg text-slate-800">商业从容度 (Serenity)</h3>
+                    </div>
+                    <p class="text-xs text-slate-500 mb-5 h-8">转化健康度，反向衡量生存焦虑<br>(决定切入痛点与产品包装)</p>
+                    <ul class="space-y-4 text-sm">
+                        <li class="bg-slate-50 p-3 rounded">
+                            <span class="font-bold text-slate-800 block mb-1">1. 独立客源占比 (40%)</span>
+                            <div class="text-xs text-slate-500 font-mono">(本品独占线索 / 本品总线索)*100</div>
+                        </li>
+                        <li class="bg-slate-50 p-3 rounded">
+                            <span class="font-bold text-slate-800 block mb-1">2. 价格企稳度 (30%)</span>
+                            <div class="text-xs text-slate-500 font-mono">100 - MAX(0, 本月折扣 - 上月折扣)*100</div>
+                        </li>
+                        <li class="bg-slate-50 p-3 rounded">
+                            <span class="font-bold text-slate-800 block mb-1">3. 漏斗转化顺畅度 (30%)</span>
+                            <div class="text-xs text-slate-500 font-mono">(本品转化率 / 大盘均转化率)*50</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 border-t-4 border-t-amber-500 card-shadow flex flex-col">
+                    <div class="flex items-center mb-2">
+                        <span class="bg-amber-100 text-amber-700 font-black w-8 h-8 rounded-lg flex items-center justify-center mr-3">Z</span>
+                        <h3 class="font-bold text-lg text-slate-800">气泡大小 (体量)</h3>
+                    </div>
+                    <p class="text-xs text-slate-500 mb-5 h-8">决定兵力投入与KPI基准</p>
+                    <div class="bg-slate-50 border border-slate-200 p-6 rounded-xl flex flex-col items-center justify-center flex-1">
+                        <span class="text-sm text-slate-500 font-bold mb-4">核心计算</span>
+                        <div class="font-bold text-xl text-slate-800 text-center leading-loose">
+                            绝对销量基数<br>
+                            <span class="text-slate-400">×</span><br>
+                            销量环比增速
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-amber-50 border border-amber-200 rounded-xl p-6 card-shadow">
+                <div class="flex items-center gap-2 mb-4 text-amber-700">
+                    <i class="ph-fill ph-calculator text-2xl"></i>
+                    <h3 class="font-bold text-lg">底层逻辑自洽测算</h3>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white p-5 rounded-lg border border-amber-100 shadow-sm">
+                        <span class="block text-slate-500 text-sm mb-2 font-medium">公式 1：总预算上限 (钱袋子) =</span>
+                        <span class="text-amber-600 font-bold text-lg">Z轴(体量) × (100 - Y轴从容度)</span>
+                    </div>
+                    <div class="bg-white p-5 rounded-lg border border-amber-100 shadow-sm">
+                        <span class="block text-slate-500 text-sm mb-2 font-medium">公式 2：平台能拿到的切片份额 =</span>
+                        <span class="text-blue-600 font-bold text-lg">X轴(势能)与Y轴(从容度)的痛点匹配率</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-2xl p-6 card-shadow border border-slate-100">
+            <div class="flex justify-between items-end mb-4">
+                <div class="flex items-center gap-2">
+                    <i class="ph-fill ph-chart-scatter text-3xl text-blue-600"></i>
+                    <h2 class="text-2xl font-bold text-slate-800">客户分群四象限气泡图</h2>
+                </div>
+                <div class="text-sm font-medium text-slate-600 bg-slate-100 px-4 py-2 rounded-full border border-slate-200">
+                    ⚪ 气泡大小 (Z轴) = 预算上限与商业体量
+                </div>
+            </div>
+            
+            <div id="chart-bubble" class="w-full bg-slate-50 rounded-xl border border-slate-200" style="height: 650px;"></div>
+            
+            <div class="mt-4 p-4 bg-blue-50 border border-blue-100 rounded-xl text-sm text-slate-700">
+                <span class="font-bold text-blue-800">💡 坐标系设计解读：</span> 
+                图表中心十字为 50分 绝对阈值线。右上角（Q1）为高势能高从容的战略高地；而最焦虑的左下角被 <strong>Z轴（商业体量气泡）</strong> 撕裂为两类：体量庞大的 <span class="font-bold text-amber-600">【内卷绞肉机】</span>（支撑营收的主力），以及体量微小、预算枯竭的 <span class="font-bold text-red-500">【生存挣扎域】</span>（需控制人力止损）。
+            </div>
+        </section>
+
+        <section>
+            <div class="flex items-center gap-2 mb-6">
+                <i class="ph-fill ph-crosshair text-3xl text-slate-800"></i>
+                <h2 class="text-2xl font-bold text-slate-800">四大客群商业变现战术包</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <div class="bg-white rounded-xl p-8 border border-slate-200 card-shadow relative overflow-hidden flex flex-col">
+                    <div class="absolute top-0 right-0 w-2 h-full bg-blue-500"></div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-xl font-bold text-blue-600">👑 象限一：流量黑洞域</h3>
+                        <span class="text-xs font-semibold bg-blue-50 text-blue-600 px-3 py-1.5 rounded">高势能 / 高从容</span>
+                    </div>
+                    
+                    <p class="text-sm font-bold text-slate-800 mb-2">▶ 代表：鸿蒙智行、小米、理想</p>
+                    <p class="text-sm text-slate-500 mb-6"><strong>核心痛点：</strong>流量溢出，但高阶智驾教育成本高，面临交付转化瓶颈。</p>
+                    
+                    <div class="bg-blue-50 p-5 rounded-xl flex-1">
+                        <div class="font-bold text-blue-800 text-base mb-4">【策略：从“广告投放在哪”到“信任代理在哪”】</div>
+                        
+                        <div class="mb-5">
+                            <span class="font-bold text-slate-800 block mb-1.5">第一层：破冰 (Breakthrough)</span>
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                不讲线索。讲有98%的在之家进行技术调研、参数对比、口碑验证的静默决策者。退出之家，意味着放弃了品牌最专业、最决定性的‘信任终点站’。
+                            </p>
+                        </div>
+                        <div>
+                            <span class="font-bold text-slate-800 block mb-1.5">第二层：共创 (Co-Creation)</span>
+                            <p class="text-sm text-slate-700 leading-relaxed mb-2">
+                                <span class="font-semibold text-slate-900">产品：</span>《技术兑现力白皮书》、《高阶智驾真实场景横评》，利用“第三方压缩器”身份，把生硬的智驾参数转化成“确定性体验”。
+                            </p>
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                <span class="font-semibold text-slate-900">交付价值：</span>稳定溢价与品牌确定性，避免沦为“数码产品化”的快速贬值。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 border border-slate-200 card-shadow relative overflow-hidden flex flex-col">
+                    <div class="absolute top-0 right-0 w-2 h-full bg-purple-500"></div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-xl font-bold text-purple-600">🛡️ 象限二：品牌重塑域</h3>
+                        <span class="text-xs font-semibold bg-purple-50 text-purple-600 px-3 py-1.5 rounded">高势能 / 低从容</span>
+                    </div>
+                    
+                    <p class="text-sm font-bold text-slate-800 mb-2">▶ 代表：BBA、大众、雷克萨斯</p>
+                    <p class="text-sm text-slate-500 mb-6"><strong>核心痛点：</strong>燃油时代光环衰退，基盘大，急需对抗新势力洗脑。</p>
+                    
+                    <div class="bg-purple-50 p-5 rounded-xl flex-1">
+                        <div class="font-bold text-purple-800 text-base mb-4">【策略：守护存量用户 拦截新势力流向】</div>
+                        <p class="text-sm font-bold text-slate-800 mb-3">可感知的“油电平替”转化路径：</p>
+                        
+                        <div class="space-y-4 text-sm text-slate-700">
+                            <div>
+                                <span class="font-bold text-slate-900 block mb-1">SOM (心智份额) 偏移度：</span>
+                                <p class="leading-relaxed">投放前后，本品新能源与竞品新能源的搜索关联对比变化。</p>
+                            </div>
+                            <div>
+                                <span class="font-bold text-slate-900 block mb-1">基盘用户拦截率：</span>
+                                <p class="leading-relaxed">监测原燃油老车主在产生换购意向时，第一点击是否为本品新能源。</p>
+                            </div>
+                            <div>
+                                <span class="font-bold text-slate-900 block mb-1">信任指数 (Trust Score)：</span>
+                                <p class="leading-relaxed">抓取用户对该品牌新能源技术的“正面评论关键词”占比提升。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 border border-slate-200 card-shadow relative overflow-hidden flex flex-col">
+                    <div class="absolute top-0 right-0 w-2 h-full bg-amber-500"></div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-xl font-bold text-amber-600">🌪️ 象限三：内卷绞肉机</h3>
+                        <span class="text-xs font-semibold bg-amber-50 text-amber-700 px-3 py-1.5 rounded border border-amber-200">营收基本盘</span>
+                    </div>
+                    
+                    <p class="text-sm font-bold text-slate-800 mb-2">▶ 代表：奇瑞风云、吉利银河、部分比亚迪</p>
+                    <p class="text-sm text-slate-500 mb-6"><strong>核心痛点：</strong>车海战术，深陷价格红海，极度看重线索ROI与即时转化。</p>
+                    
+                    <div class="bg-amber-50 p-5 rounded-xl flex-1">
+                        <div class="font-bold text-amber-800 text-base mb-4">【策略：竞品拦截与线索深加工】</div>
+                        
+                        <div class="space-y-5">
+                            <div>
+                                <span class="font-bold text-slate-900 block mb-1">竞品流失预警系统：</span>
+                                <p class="text-sm text-slate-700 leading-relaxed">
+                                    监测有多少人在对比本品后，最终去查看了竞品的降价信息，提供“即时价格反击包”。高频竞品对比首屏强截流方案、竞品战败线索挽回包 & 区域清库下沉突击营。
+                                </p>
+                            </div>
+                            <div>
+                                <span class="font-bold text-slate-900 block mb-1">销量贡献确定性：</span>
+                                <p class="text-sm text-slate-700 leading-relaxed">
+                                    挖掘98%静默用户的品牌行为，放大之家价值贡献。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 border border-slate-200 card-shadow relative overflow-hidden flex flex-col">
+                    <div class="absolute top-0 right-0 w-2 h-full bg-red-500"></div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-xl font-bold text-red-600">🏥 象限四：生存挣扎域</h3>
+                        <span class="text-xs font-semibold bg-red-50 text-red-600 px-3 py-1.5 rounded">低势能 / 低从容</span>
+                    </div>
+                    
+                    <p class="text-sm font-bold text-slate-800 mb-2">▶ 代表：弱势合资、边缘自主 (马自达、福特等)</p>
+                    <p class="text-sm text-slate-500 mb-6"><strong>核心痛点：</strong>经销商大面积退网，预算枯竭，只认单车转化。</p>
+                    
+                    <div class="bg-red-50 p-5 rounded-xl flex-1">
+                        <div class="font-bold text-red-800 text-base mb-4">【策略：卖标品收割与自动维系】</div>
+                        
+                        <div class="space-y-4">
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                <span class="font-bold text-slate-900">主推：</span>标准化 SaaS 线索分发包。
+                            </p>
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                <span class="font-bold text-slate-900">执行思路：</span>交由内勤销售主导，严禁占用核心策略与内容资源，低成本维系，及时止损。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        // 全局强制非衬线字体，应用于所有 ECharts 实例
+        const globalFont = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif';
+
+        document.addEventListener('DOMContentLoaded', function () {
+            
+            // ----------------------------------------------------
+            // 1. 拓展力：缺口瀑布图
+            // ----------------------------------------------------
+            const waterfallDom = document.getElementById('waterfall-chart');
+            const waterfallChart = echarts.init(waterfallDom);
+            const waterfallOption = {
+                textStyle: { fontFamily: globalFont },
+                tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
+                grid: { left: '2%', right: '5%', bottom: '5%', top: '15%', containLabel: true },
+                xAxis: { 
+                    type: 'category', 
+                    data: ['商机后总额', '整体目标\n缺口', '非会员目\n标缺口', '会员目标\n缺口'],
+                    axisLabel: { color: '#1e293b', fontSize: 10, fontWeight: 'bold', interval: 0, lineHeight: 14 }
+                },
+                yAxis: { 
+                    type: 'value', name: '金额 (亿元)', nameTextStyle: { color: '#64748b' },
+                    axisLabel: { color: '#64748b' }, splitLine: { lineStyle: { color: '#e2e8f0', type: 'dashed' } },
+                    max: 12
+                },
+                series: [
+                    {
+                        name: 'Base', type: 'bar', stack: 'Total',
+                        itemStyle: { borderColor: 'transparent', color: 'transparent' },
+                        data: [0, 7, 8.7, 7]
+                    },
+                    {
+                        name: '金额', type: 'bar', stack: 'Total', barWidth: '50%',
+                        label: { show: true, position: 'inside', formatter: '{c}亿', color: '#fff', fontWeight: 'bold', fontSize: 13 },
+                        itemStyle: {
+                            color: function(params) {
+                                const colors = ['#40b4ff', '#ef4444', '#f87171', '#fca5a5'];
+                                return colors[params.dataIndex];
+                            }
+                        },
+                        data: [11, 4, 2.3, 1.7]
+                    }
+                ]
+            };
+            waterfallChart.setOption(waterfallOption);
+
+            // ----------------------------------------------------
+            // 2. 拓展力：头部份额双轴图 (坐标最大值 20%)
+            // ----------------------------------------------------
+            const shareDom = document.getElementById('share-chart');
+            const shareChart = echarts.init(shareDom);
+            const shareOption = {
+                textStyle: { fontFamily: globalFont },
+                tooltip: { trigger: 'axis', axisPointer: { type: 'cross' } },
+                legend: { data: ['全网总预算', '之家预算', '之家预算占比'], textStyle: { color: '#1e293b', fontSize: 10 }, top: 0, itemWidth: 14, itemHeight: 8 },
+                grid: { top: '20%', bottom: '5%', left: '2%', right: '2%', containLabel: true },
+                xAxis: { 
+                    type: 'category', 
+                    data: ['雷克萨斯ES', '吉利银河', '启境GT7', 'WEY V9X', '上汽奥迪E7X'],
+                    axisLabel: { color: '#475569', fontSize: 10, interval: 0 }
+                },
+                yAxis: [
+                    { 
+                        type: 'value', name: '金额(万)', nameTextStyle: {color: '#64748b', fontSize: 10},
+                        axisLabel: { color: '#64748b', fontSize: 10 }, splitLine: { show: false },
+                        max: 10000
+                    },
+                    { 
+                        type: 'value', name: '占比(%)', nameTextStyle: {color: '#64748b', fontSize: 10},
+                        axisLabel: { color: '#64748b', formatter: '{value}%', fontSize: 10 }, splitLine: { lineStyle: { color: '#e2e8f0', type: 'dashed' } },
+                        max: 20
+                    }
+                ],
+                series: [
+                    { name: '全网总预算', type: 'bar', data: [1500, 1250, 3000, 2400, 8400], itemStyle: { color: '#1e3a8a' }, barWidth: '25%' },
+                    { name: '之家预算', type: 'bar', data: [100, 150, 400, 400, 1500], itemStyle: { color: '#40b4ff' }, barWidth: '25%' },
+                    { 
+                      name: '之家预算占比', type: 'line', yAxisIndex: 1, data: [7, 12, 13, 17, 18], 
+                      itemStyle: { color: '#f59e0b' }, symbolSize: 6, lineStyle: { width: 2 },
+                      label: { show: true, formatter: '{c}%', color: '#d97706', fontSize: 11, fontWeight: 'bold', position: 'top' }
+                    }
+                ]
+            };
+            shareChart.setOption(shareOption);
+
+            // ----------------------------------------------------
+            // 3. 战略全景四象限气泡图
+            // ----------------------------------------------------
+            const bubbleDom = document.getElementById('chart-bubble');
+            const bubbleChart = echarts.init(bubbleDom);
+            
+            // X>50, Y>50: Q1 流量黑洞
+            const dataQ1 = [
+                [85, 80, 15, '小米', 'Q1'], [80, 85, 18, '华为问界', 'Q1'], [75, 75, 12, '理想', 'Q1'],
+                [92, 90, 25, '蔚来', 'Q1'], [88, 82, 30, '特斯拉', 'Q1'], [78, 85, 10, '智己', 'Q1'], 
+                [82, 70, 15, '腾势', 'Q1'], [76, 75, 12, '方程豹', 'Q1'],
+                [72, 88, 14, '极氪', 'Q1'], [86, 65, 8, '岚图', 'Q1'], [65, 78, 6, '极石', 'Q1'], [68, 62, 10, '阿维塔', 'Q1'], [70, 72, 9, '昊铂', 'Q1']
+            ];
+            // X>50, Y<50: Q2 品牌重塑
+            const dataQ2 = [
+                [85, 30, 25, '奔驰', 'Q2'], [75, 25, 30, '大众', 'Q2'], [70, 40, 10, '雷克萨斯', 'Q2'],
+                [88, 40, 18, '保时捷', 'Q2'], [72, 35, 15, '沃尔沃', 'Q2'], [68, 45, 12, '凯迪拉克', 'Q2'], 
+                [65, 42, 10, '林肯', 'Q2'], [76, 38, 14, '路虎', 'Q2'],
+                [80, 22, 28, '奥迪', 'Q2'], [82, 28, 26, '宝马', 'Q2'], [60, 30, 35, '丰田', 'Q2'], [62, 20, 30, '本田', 'Q2'], [55, 35, 20, '别克', 'Q2']
+            ];
+            // X<50, Y>50: Q3 边缘佛系
+            const dataQ3 = [
+                [30, 80, 4, '斯巴鲁', 'Q3'], [25, 75, 3, '捷尼赛思', 'Q3'],
+                [45, 85, 6, 'MINI', 'Q3'], [42, 78, 5, 'smart', 'Q3'], [38, 70, 4, '路特斯', 'Q3'], 
+                [35, 82, 8, '进口大众', 'Q3'], [32, 88, 3, '阿斯顿·马丁', 'Q3'],
+                [48, 92, 2, '法拉利', 'Q3'], [44, 90, 2, '兰博基尼', 'Q3'], [36, 85, 1, '迈凯伦', 'Q3'], [28, 72, 3, '玛莎拉蒂', 'Q3'], [20, 65, 2, '阿尔法罗密欧', 'Q3']
+            ];
+            // X<50, Y<50: Q4 存量焦虑
+            const dataQ4 = [
+                [45, 30, 40, '吉利', 'Q4'], [40, 20, 35, '奇瑞', 'Q4'], [35, 25, 28, '长安', 'Q4'],
+                [20, 15, 5, '马自达', 'Q4'], [25, 20, 4, '福特', 'Q4'],
+                [42, 35, 30, '哈弗', 'Q4'], [38, 28, 25, '广汽传祺', 'Q4'], [30, 22, 18, '名爵', 'Q4'], [28, 25, 15, '荣威', 'Q4'], [35, 18, 20, '现代', 'Q4'],
+                [32, 15, 18, '起亚', 'Q4'], [22, 10, 6, '标致', 'Q4'], [18, 8, 4, '雪铁龙', 'Q4'], [15, 5, 2, 'DS', 'Q4'], [10, 12, 1, '斯威', 'Q4']
+            ];
+
+            const bubbleOption = {
+                textStyle: { fontFamily: globalFont },
+                tooltip: {
+                    formatter: function (p) {
+                        if(p.componentType === 'markLine') return null;
+                        return `<div style="font-weight:bold;color:#1e293b;margin-bottom:5px;">${p.data[3]}</div>
+                                <div style="font-size:12px;color:#475569;">品牌势能 (X): <span style="font-weight:bold;color:#000;">${p.data[0]}</span></div>
+                                <div style="font-size:12px;color:#475569;">商业从容度 (Y): <span style="font-weight:bold;color:#000;">${p.data[1]}</span></div>
+                                <div style="font-size:12px;color:#475569;">商业体量基数 (Z): <span style="font-weight:bold;color:#000;">${p.data[2]}</span></div>`;
+                    }
+                },
+                grid: { top: '8%', bottom: '15%', left: '10%', right: '8%' },
+                xAxis: {
+                    name: '品牌势能 (Momentum) →\n{sub|(让利越少、净流入越高)}',
+                    nameLocation: 'middle',
+                    nameGap: 45,
+                    type: 'value', min: 0, max: 100,
+                    axisLabel: { color: '#64748b' }, 
+                    nameTextStyle: { 
+                        color: '#1e293b', fontSize: 14, fontWeight: 'bold', align: 'center',
+                        rich: { sub: { color: '#64748b', fontSize: 12, fontWeight: 'normal', padding: [4, 0, 0, 0] } }
+                    },
+                    splitLine: { show: false }
+                },
+                yAxis: {
+                    name: '商业从容度 (Serenity) →\n{sub|(客源越独立、价格越企稳)}',
+                    nameLocation: 'middle',
+                    nameGap: 55,
+                    type: 'value', min: 0, max: 100,
+                    axisLabel: { color: '#64748b' }, 
+                    nameTextStyle: { 
+                        color: '#1e293b', fontSize: 14, fontWeight: 'bold', align: 'center',
+                        rich: { sub: { color: '#64748b', fontSize: 12, fontWeight: 'normal', padding: [4, 0, 0, 0] } }
+                    },
+                    splitLine: { show: false }
+                },
+                series: [
+                    // 十字准星线
+                    {
+                        name: '基准线', type: 'scatter', data: [],
+                        markLine: {
+                            silent: true, symbol: 'none',
+                            lineStyle: { color: '#94a3b8', type: 'solid', width: 2 },
+                            data: [
+                                { xAxis: 50, label: { formatter: '势能均线 (50)', position: 'end', color: '#64748b'} },
+                                { yAxis: 50, label: { formatter: '从容度均线 (50)', position: 'end', color: '#64748b'} }
+                            ]
+                        }
+                    },
+                    {
+                        name: '流量黑洞域', type: 'scatter', data: dataQ1,
+                        itemStyle: { color: 'rgba(59, 130, 246, 0.7)', borderColor: '#2563eb', borderWidth: 1.5 },
+                        symbolSize: d => Math.max(d[2] * 1.5, 12),
+                        label: { show: true, formatter: '{@[3]}', position: 'top', color: '#1e293b', fontWeight: 'bold', fontSize: 11 }
+                    },
+                    {
+                        name: '品牌重塑域', type: 'scatter', data: dataQ2,
+                        itemStyle: { color: 'rgba(168, 85, 247, 0.7)', borderColor: '#9333ea', borderWidth: 1.5 },
+                        symbolSize: d => Math.max(d[2] * 1.5, 12),
+                        label: { show: true, formatter: '{@[3]}', position: 'bottom', color: '#1e293b', fontWeight: 'bold', fontSize: 11 }
+                    },
+                    {
+                        name: '边缘佛系域', type: 'scatter', data: dataQ3,
+                        itemStyle: { color: 'rgba(20, 184, 166, 0.7)', borderColor: '#0d9488', borderWidth: 1.5 },
+                        symbolSize: d => Math.max(d[2] * 2, 12),
+                        label: { show: true, formatter: '{@[3]}', position: 'top', color: '#1e293b', fontWeight: 'bold', fontSize: 11 }
+                    },
+                    {
+                        name: '存量焦虑集群', type: 'scatter', data: dataQ4,
+                        itemStyle: { 
+                            color: function(params) { return params.data[2] >= 15 ? 'rgba(245, 158, 11, 0.7)' : 'rgba(239, 68, 68, 0.7)'; }, 
+                            borderColor: '#fff', borderWidth: 1.5 
+                        },
+                        symbolSize: d => Math.max(d[2] * 1.2, 10),
+                        label: { show: true, formatter: '{@[3]}', position: 'right', color: '#1e293b', fontWeight: 'bold', fontSize: 11 }
+                    }
+                ]
+            };
+            bubbleChart.setOption(bubbleOption);
+
+            // 响应式重绘
+            window.addEventListener('resize', () => {
+                waterfallChart.resize();
+                shareChart.resize();
+                bubbleChart.resize();
+            });
+        });
+    </script>
+</body>
+</html>
